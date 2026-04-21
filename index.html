@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الدروس المهمة في الامتحان النهائي – لغتي الجميلة – الصف الخامس</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Cairo:wght@400;600;700;900&display=swap');
+
+  :root {
+    --green: #1a6b3a;
+    --green-light: #2d9e58;
+    --green-pale: #e8f5ed;
+    --gold: #c8902a;
+    --gold-light: #f0c060;
+    --red: #c0392b;
+    --red-pale: #fdecea;
+    --dark: #1c2b20;
+    --text: #2d3a30;
+    --bg: #f4f9f5;
+    --white: #ffffff;
+    --border: #b8d9c4;
+    --shadow: 0 4px 20px rgba(26,107,58,0.12);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Tajawal', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    direction: rtl;
+    min-height: 100vh;
+  }
+
+  /* ===== HEADER ===== */
+  .header {
+    background: linear-gradient(135deg, var(--dark) 0%, var(--green) 60%, var(--green-light) 100%);
+    color: white;
+    text-align: center;
+    padding: 32px 20px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .header-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 4px 18px;
+    font-size: 13px;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+  }
+  .header h1 {
+    font-family: 'Cairo', sans-serif;
+    font-size: clamp(18px, 4vw, 26px);
+    font-weight: 900;
+    line-height: 1.4;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+  .header h1 span {
+    color: var(--gold-light);
+  }
+  .header-sub {
+    margin-top: 8px;
+    font-size: 13px;
+    opacity: 0.85;
+  }
+
+  /* ===== CONTAINER ===== */
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 24px 16px 40px;
+  }
+
+  /* ===== SECTION TITLE ===== */
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 18px;
+    font-weight: 900;
+    color: white;
+    background: linear-gradient(90deg, var(--green) 0%, var(--green-light) 100%);
+    padding: 10px 18px;
+    border-radius: 10px;
+    margin: 28px 0 16px;
+    box-shadow: var(--shadow);
+  }
+  .section-title.red-section {
+    background: linear-gradient(90deg, var(--red) 0%, #e74c3c 100%);
+  }
+  .section-title .icon {
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+
+  /* ===== LITERARY TABLE ===== */
+  .lit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .lit-card {
+    background: var(--white);
+    border-radius: 12px;
+    border: 2px solid var(--border);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+  }
+  .lit-card:hover { transform: translateY(-2px); }
+  .lit-card-header {
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%);
+    color: white;
+    text-align: center;
+    padding: 10px 14px;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .lit-card-body {
+    padding: 12px 14px;
+  }
+  .lit-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 7px 0;
+    border-bottom: 1px dashed var(--border);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .lit-item:last-child { border-bottom: none; }
+  .lit-item::before {
+    content: '◆';
+    color: var(--green-light);
+    font-size: 10px;
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+
+  /* ===== HIFZ BOX ===== */
+  .hifz-box {
+    background: linear-gradient(135deg, #fff8e6 0%, #fef3cc 100%);
+    border: 2px solid var(--gold);
+    border-radius: 12px;
+    padding: 16px 20px;
+    box-shadow: 0 4px 15px rgba(200,144,42,0.15);
+  }
+  .hifz-title {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 900;
+    color: var(--gold);
+    font-size: 15px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hifz-content {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--dark);
+  }
+
+  /* ===== COMPARE TABLE ===== */
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    font-size: 13.5px;
+  }
+  .compare-table th {
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%);
+    color: white;
+    padding: 11px 14px;
+    text-align: center;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+  }
+  .compare-table td {
+    padding: 10px 14px;
+    text-align: center;
+    border-bottom: 1px solid var(--border);
+    background: var(--white);
+    line-height: 1.6;
+  }
+  .compare-table tr:nth-child(even) td { background: var(--green-pale); }
+  .compare-table tr:last-child td { border-bottom: none; }
+  .compare-table .col-label {
+    font-weight: 700;
+    color: var(--green);
+    text-align: right;
+    font-family: 'Cairo', sans-serif;
+  }
+
+  /* ===== GRAMMAR & SPELLING GRID ===== */
+  .grammar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .grammar-chip {
+    background: linear-gradient(135deg, var(--green) 0%, var(--green-light) 100%);
+    color: white;
+    text-align: center;
+    padding: 14px 10px;
+    border-radius: 10px;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: var(--shadow);
+    transition: transform 0.2s;
+  }
+  .grammar-chip:hover { transform: scale(1.04); }
+
+  /* ===== TWO COLUMNS ===== */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .focus-card {
+    background: var(--white);
+    border-radius: 12px;
+    border: 2px solid var(--border);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+  }
+  .focus-card-header {
+    padding: 10px 14px;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .focus-card-header.green { background: var(--green-pale); color: var(--green); border-bottom: 2px solid var(--border); }
+  .focus-card-header.red { background: var(--red-pale); color: var(--red); border-bottom: 2px solid #f5c6c2; }
+  .focus-card-body {
+    padding: 12px 14px;
+  }
+  .focus-item {
+    font-size: 13px;
+    line-height: 1.8;
+    padding: 4px 0;
+    border-bottom: 1px dashed var(--border);
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+  }
+  .focus-item:last-child { border-bottom: none; }
+  .focus-item .dot { color: var(--green-light); font-size: 10px; margin-top: 5px; flex-shrink: 0; }
+  .focus-item .dot.red { color: var(--red); }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    text-align: center;
+    margin-top: 32px;
+    padding: 16px;
+    font-size: 12px;
+    color: #7a9a85;
+    border-top: 1px dashed var(--border);
+  }
+
+  /* ===== PRINT ===== */
+  @media print {
+    body { background: white; }
+    .header { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .section-title, .grammar-chip, .lit-card-header, .compare-table th { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+  @media (max-width: 600px) {
+    .lit-grid, .two-col { grid-template-columns: 1fr; }
+    .grammar-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="header-badge">📚 مراجعة الامتحان النهائي</div>
+  <h1>الدروس المهمة في الامتحان النهائي<br><span>مادة اللغة العربية – الصف الخامس – الفصل الثاني</span></h1>
+  <div class="header-sub">إعداد: الأستاذ خليل البلوشي &nbsp;|&nbsp; مدرسة سعد بن معاذ للتعليم الأساسي</div>
+</div>
+
+<div class="container">
+
+  <!-- ====== أولاً: النصوص الأدبية ====== -->
+  <div class="section-title">
+    <span class="icon">📖</span>
+    أولاً: مهاراتي في القراءة – النصوص الأدبية فقط
+  </div>
+
+  <div class="lit-grid">
+    <!-- قصيدة نصائح طبيب -->
+    <div class="lit-card">
+      <div class="lit-card-header">📜 قصيدة نصائح طبيب</div>
+      <div class="lit-card-body">
+        <div class="lit-item">شرح الأبيات</div>
+        <div class="lit-item">معاني المفردات</div>
+        <div class="lit-item">مظاهر الجمال</div>
+        <div class="lit-item">متابعة الأسئلة الخاصة بالدرس</div>
+      </div>
+    </div>
+
+    <!-- قصيدة الغراب والثعلب -->
+    <div class="lit-card">
+      <div class="lit-card-header">🦊 قصيدة الغراب والثعلب</div>
+      <div class="lit-card-body">
+        <div class="lit-item">شرح الأبيات</div>
+        <div class="lit-item">معاني المفردات</div>
+        <div class="lit-item">مظاهر الجمال</div>
+        <div class="lit-item">حل الأسئلة الخاصة بالدرس</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- نصوص الحفظ -->
+  <div style="margin-top:16px;">
+    <div class="hifz-box">
+      <div class="hifz-title">⭐ نصوص الحفظ</div>
+      <div class="hifz-content">
+        حفظ <strong> أبيات</strong> من قصيدة <strong>نصائح طبيب</strong> كاملةً شفهيًا وكتابةً
+      </div>
+    </div>
+  </div>
+
+  <!-- تركيزات خاصة -->
+  <div style="margin-top:20px;">
+    <div class="hifz-box" style="background: linear-gradient(135deg,#eaf4ff,#d0eaff); border-color:#3a8abf;">
+      <div class="hifz-title" style="color:#1a5c8a;">📌 تركيزات خاصة في كتاب القراءة</div>
+      <div class="hifz-content" style="font-weight:700; margin-bottom:8px;">ملخص مقارنة النصوص الواردة في الفصل الثاني:</div>
+      <table class="compare-table" style="margin-top:0;">
+        <thead>
+          <tr>
+            <th>العنصر</th>
+            <th>النص التفسيري</th>
+            <th>النص التوجيهي</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-label">التعريف</td>
+            <td>نص يشرح ويوضح ظاهرة أو موضوع علمي</td>
+            <td>نص يقدم إرشادات وخطوات لتنفيذ مهمة معينة</td>
+          </tr>
+          <tr>
+            <td class="col-label">الهدف</td>
+            <td>تقديم المعلومات وشرحها بطريقة مبسطة</td>
+            <td>توجيه القارئ لأداء مهمة محددة بنجاح</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ====== ثانياً: النحو والصرف والإملاء ====== -->
+  <div class="section-title" style="margin-top:34px;">
+    <span class="icon">✍️</span>
+    ثانياً: مهاراتي في الكتابة – الدروس المهمة في النحو والصرف والإملاء
+  </div>
+
+  <div class="grammar-grid">
+    <div class="grammar-chip">⚙️<br>كان وأخواتها</div>
+    <div class="grammar-chip">🔤<br>إنَّ وأخواتها</div>
+    <div class="grammar-chip">🔡<br>الفاصلة المنقوطة</div>
+    <div class="grammar-chip">📝<br>الألف في آخر الأفعال</div>
+    <div class="grammar-chip">〝〞<br>علامة التنصيص</div>
+  </div>
+
+  <!-- تركيزات النحو -->
+  <div class="two-col">
+    <div class="focus-card">
+      <div class="focus-card-header green">🔍 تركيزات خاصة في النحو</div>
+      <div class="focus-card-body">
+        <div class="focus-item"><span class="dot">◆</span> استخراج من الفقرة:<br>اسم كان وأخواتها أو خبرها<br>اسم إنَّ وأخواتها أو خبرها<br>(فعل ناسخ، أو حرف ناسخ)</div>
+        <div class="focus-item"><span class="dot">◆</span> إعراب الكلمات التي تحتها خط</div>
+        <div class="focus-item"><span class="dot">◆</span> ضبط الكلمات بوضع الحركة الإعرابية الصحيحة في نهاياتها</div>
+        <div class="focus-item"><span class="dot">◆</span> تصويب الخطأ في فرع النحو: التركيز على الحركة الإعرابية الصحيحة</div>
+        <div class="focus-item"><span class="dot">◆</span> حفظ القواعد الموجودة في الكتاب</div>
+        <div class="focus-item"><span class="dot">◆</span> مراجعة قواعد الفصل الأول: الجملة الفعلية، الجملة الاسمية، شبه الجملة (حروف الجر والاسم المجرور)</div>
+      </div>
+    </div>
+
+    <div class="focus-card">
+      <div class="focus-card-header red">✏️ تركيزات خاصة في الإملاء</div>
+      <div class="focus-card-body">
+        <div class="focus-item"><span class="dot red">◆</span> استخراج الكلمات والأفعال المنتهية بألف ممدودة أو مقصورة</div>
+        <div class="focus-item"><span class="dot red">◆</span> ذكر سبب كتابة الألف اللينة ممدودة أو مقصورة (ثلاثية أو أكثر من ثلاثية)</div>
+        <div class="focus-item"><span class="dot red">◆</span> التركيز على كلمة «يُحيي» وسبب مخالفتها للقاعدة</div>
+        <div class="focus-item"><span class="dot red">◆</span> سؤال تصويب الخطأ في فرع الإملاء: تصحيح الكلمات المنتهية بألف مقصورة أو ممدودة مع ذكر السبب</div>
+        <div class="focus-item"><span class="dot red">◆</span> حفظ مواضع كتابة الفاصلة المنقوطة وعلامة التنصيص</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    ملقول بتصرف – الأستاذ خليل البلوشي &nbsp;|&nbsp; مدرسة سعد بن معاذ للتعليم الأساسي &nbsp;|&nbsp; الفصل الدراسي الثاني 2025/2026
+  </div>
+</div>
+
+</body>
+</html>
